@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jose Arturo Avendano | Portfolio</title>
+    <meta name="description" content="Portafolio de Jose Arturo Avendano Romero, Ingeniero en Ciencias de la Computación y Desarrollador Junior Full Stack.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="custom-cursor"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">
+                <span class="neon-dot"></span> jarturo.dev
+            </a>
+            <div class="nav-links">
+                <a href="#proyectos" class="nav-link">Proyectos</a>
+                <a href="#experiencia" class="nav-link">Experiencia</a>
+                <a href="#stack" class="nav-link">Stack</a>
+            </div>
+            <div class="nav-icons">
+                <a href="https://github.com/ArturoRomr0" target="_blank" class="nav-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section: Terminal -->
+        <section class="hero" id="hero">
+            <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="close"></span>
+                            <span class="minimize"></span>
+                            <span class="maximize"></span>
+                        </div>
+                        <div class="terminal-title">jarturo@portfolio: ~</div>
+                    </div>
+                    <div class="terminal-body" id="terminal-body">
+                        <div class="command-line">
+                            <span class="prompt">jarturo@portfolio:~$</span> <span class="command" id="typing-command"></span><span class="cursor active" id="initial-cursor"></span>
+                        </div>
+                        <div class="terminal-output hidden" id="terminal-output">
+                            <div class="output-line"><span class="label">Nombre:</span> Jose Arturo Avendano Romero</div>
+                            <div class="output-line"><span class="label">Contacto:</span> arturo.rom.dev@gmail.com</div>
+                            <div class="output-line"><span class="label">Ubicación:</span> Puebla, México</div>
+                            <div class="output-line"><span class="label">Profesión:</span> Ingeniero en Ciencias de la Computación (egresado BUAP 2025, inicio 2019)</div>
+                            <div class="output-line"><span class="label">Rol:</span> Desarrollador Junior Full Stack</div>
+                            <div class="output-line"><span class="label">Descripción:</span> Apasionado por crear soluciones tecnológicas y optimizar procesos mediante software</div>
+                            <div class="output-line"><span class="label">Tecnologías:</span> HTML · CSS · JavaScript · Java · Node.js · Python · Laravel · MySQL · Git</div>
+                            <div class="output-line"><span class="label">Estado actual:</span> "Construyendo el futuro, un commit a la vez"</div>
+                        </div>
+                        <div class="command-line current-line hidden" id="current-line">
+                            <span class="prompt">jarturo@portfolio:~$</span> <span class="cursor active"></span>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <div class="grid-layout">
+            <!-- Columna Principal -->
+            <div class="main-column">
+                <!-- Proyectos -->
+                <section class="section scroll-fade" id="proyectos">
+                    <div class="section-header">
+                        <h2><i class="fas fa-folder-open"></i> Proyectos</h2>
+                    </div>
+                    
+                    <div class="projects-grid">
+                        <!-- Proyecto 1 -->
+                        <div class="card project-card">
+                            <div class="card-status"><span class="status-dot"></span> Sistemas Internos</div>
+                            <h3 class="card-title">Sistema de Limpieza de Datos</h3>
+                            <p class="card-description">Sistema para limpiar y organizar reportes de ventas y compras desorganizados, aplicando cálculos para optimizar procesos internos.</p>
+                            <div class="card-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Excel</span>
+                                <span class="tech-tag">Análisis de datos</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="code-lines">&lt; /&gt; </span>
+                                <a href="#" class="card-link" aria-label="Ver código" title="Código Privado"><i class="fas fa-lock"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Proyecto 2 -->
+                        <div class="card project-card">
+                            <div class="card-status"><span class="status-dot"></span> Servicio Social</div>
+                            <h3 class="card-title">Sistema de Constancias Automáticas</h3>
+                            <p class="card-description">Sistema desarrollado durante servicio social que genera constancias automáticamente al inscribirse a eventos.</p>
+                            <div class="card-tech">
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="code-lines">&lt; /&gt; </span>
+                                <a href="#" class="card-link" aria-label="Ver código" title="Código Institucional"><i class="fas fa-lock"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Experiencia -->
+                <section class="section scroll-fade" id="experiencia">
+                    <div class="section-header">
+                        <h2><i class="fas fa-briefcase"></i> Experiencia</h2>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item card">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3 class="card-title">Auxiliar de Contabilidad</h3>
+                                <div class="timeline-date">Bak Herca (1 Año)</div>
+                                <ul class="timeline-list">
+                                    <li>Manejo de software ERP para operaciones de la empresa.</li>
+                                    <li>Gestión con herramientas del SAT y otras tareas administrativas contables.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item card">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3 class="card-title">Prácticas Profesionales</h3>
+                                <div class="timeline-date">Reciente</div>
+                                <ul class="timeline-list">
+                                    <li>Limpieza y análisis de datos.</li>
+                                    <li>Optimización de procesos internos mediante automatización.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item card">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3 class="card-title">Servicio Social</h3>
+                                <div class="timeline-date">BUAP</div>
+                                <ul class="timeline-list">
+                                    <li>Desarrollo de sistema automatizado de constancias.</li>
+                                    <li>Gestión de inscripciones a eventos y generación de documentos en Laravel.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Columna lateral -->
+            <div class="side-column">
+                <!-- Tech Stack -->
+                <aside class="tech-stack card scroll-fade sticky-aside" id="stack">
+                    <div class="section-header" style="margin-bottom: 1.5rem;">
+                        <h2 style="font-size: 1.1rem;"><i class="fas fa-terminal"></i> Tech Stack</h2>
+                    </div>
+                    <div class="badges-grid">
+                        <div class="tech-badge"><i class="fab fa-html5" style="color: #E34F26;"></i> HTML</div>
+                        <div class="tech-badge"><i class="fab fa-css3-alt" style="color: #1572B6;"></i> CSS</div>
+                        <div class="tech-badge"><i class="fab fa-js" style="color: #F7DF1E;"></i> JavaScript</div>
+                        <div class="tech-badge"><i class="fab fa-java" style="color: #007396;"></i> Java</div>
+                        <div class="tech-badge"><i class="fab fa-node-js" style="color: #339933;"></i> Node.js</div>
+                        <div class="tech-badge"><i class="fab fa-python" style="color: #3776AB;"></i> Python</div>
+                        <div class="tech-badge"><i class="fab fa-laravel" style="color: #FF2D20;"></i> Laravel</div>
+                        <div class="tech-badge"><i class="fas fa-database" style="color: #4479A1;"></i> MySQL</div>
+                        <div class="tech-badge"><i class="fab fa-git-alt" style="color: #F05032;"></i> Git</div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <!-- Stats / Footer -->
+        <footer class="footer scroll-fade">
+            <div class="stats-container card">
+                <div class="stats-metrics">
+                    <div class="stat-item">
+                        <span class="stat-value neon-text">2025</span>
+                        <span class="stat-label">Año de Egreso</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value neon-text">2019</span>
+                        <span class="stat-label">Inicio Carrera</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value neon-text">2+</span>
+                        <span class="stat-label">Proyectos Realizados</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value neon-text">7+</span>
+                        <span class="stat-label">Tecnologías Dominadas</span>
+                    </div>
+                </div>
+                <div class="footer-actions">
+                    <a href="https://github.com/ArturoRomr0" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="mailto:arturo.rom.dev@gmail.com" class="btn btn-secondary"><i class="far fa-envelope"></i> Contacto</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jose Arturo Avendano Romero. Construido con HTML, CSS y Vanilla JS.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
